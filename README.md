@@ -27,4 +27,12 @@ Data Structures & Algorithms practice archive with problem statements, complexit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0001-two-sum/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0125-valid-palindrome/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0125-valid-palindrome/) | Easy |
 <!---LeetCode Topics End-->
