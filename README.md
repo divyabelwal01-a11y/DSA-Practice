@@ -16,3 +16,15 @@ Data Structures & Algorithms practice archive with problem statements, complexit
 - [ ] Revisit medium/hard problems without looking at prior notes
 - [ ] Verify edge cases (empty inputs, integer overflow, disconnected graphs)
 - [ ] Re-check time and space complexity trade-offs
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0001-two-sum/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0001-two-sum/) | Easy |
+<!---LeetCode Topics End-->
