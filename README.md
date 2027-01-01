@@ -31,6 +31,7 @@ Data Structures & Algorithms practice archive with problem statements, complexit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0001-two-sum/) | Easy |
+| [0003-longest-substring-without-repeating-characters](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +41,7 @@ Data Structures & Algorithms practice archive with problem statements, complexit
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0125-valid-palindrome](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0125-valid-palindrome/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -49,6 +51,7 @@ Data Structures & Algorithms practice archive with problem statements, complexit
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Prefix Sum
