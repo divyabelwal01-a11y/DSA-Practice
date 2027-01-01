@@ -25,6 +25,7 @@ Data Structures & Algorithms practice archive with problem statements, complexit
 | [0001-two-sum](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0001-two-sum/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0283-move-zeroes/) | Easy |
+| [0643-maximum-average-subarray-i](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -43,4 +44,8 @@ Data Structures & Algorithms practice archive with problem statements, complexit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/divyabelwal01-a11y/DSA-Practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
